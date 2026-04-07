@@ -691,8 +691,8 @@ st.markdown("""
 """, unsafe_allow_html=True)
  
  
-tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
-    "Home", "How It Works", "Results", "Photos & Videos", "About Us", "Contact"
+tab1, tab2, tab3, tab4, tab5, tab6, tab7, tab8 = st.tabs([
+    "Home", "How It Works", "Results", "Photos & Videos", "About Us", "Age Versions", "Did You Know?", "Contact"
 ])
  
  
@@ -1012,8 +1012,6 @@ with tab4:
  
 # ── TAB 5: ABOUT US ───────────────────────────────────────────────────────────
 with tab5:
-
-    # Meet the Team
     st.markdown("""
     <div class="section">
         <div class="section-label">The people behind it</div>
@@ -1056,7 +1054,9 @@ with tab5:
     </div>
     """, unsafe_allow_html=True)
 
-    # Age-adapted versions
+
+# ── TAB 6: AGE VERSIONS ───────────────────────────────────────────────────────
+with tab6:
     st.markdown("""
     <div class="section">
         <div class="section-label">Adapted for every stage</div>
@@ -1093,7 +1093,9 @@ with tab5:
     </div>
     """, unsafe_allow_html=True)
 
-    # Did You Know
+
+# ── TAB 7: DID YOU KNOW ───────────────────────────────────────────────────────
+with tab7:
     st.markdown("""
     <div class="section">
         <div class="section-label">Did you know?</div>
@@ -1135,8 +1137,8 @@ with tab5:
     """, unsafe_allow_html=True)
 
 
-# ── TAB 6: CONTACT ────────────────────────────────────────────────────────────
-with tab6:
+# ── TAB 8: CONTACT ────────────────────────────────────────────────────────────
+with tab8:
     st.markdown("""
     <div class="section">
         <div class="section-label">Get in touch</div>
